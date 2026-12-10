@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "updated_at": 1796900586,
+  "plans": [
+    {
+      "id": "plan_30d",
+      "name": "Gói 30 Ngày",
+      "duration_days": 30,
+      "price_vnd": 29000,
+      "badge": "TIẾT KIỆM",
+      "subtitle": "Full tính năng • 30 ngày",
+      "max_accounts": 999,
+      "max_concurrency": 30,
+      "enabled": true,
+      "sort_order": 1
+    },
+    {
+      "id": "plan_90d",
+      "name": "Gói 90 Ngày",
+      "duration_days": 90,
+      "price_vnd": 49000,
+      "badge": "PHỔ BIẾN",
+      "subtitle": "Full tính năng • 90 ngày",
+      "max_accounts": 999,
+      "max_concurrency": 30,
+      "enabled": true,
+      "sort_order": 2
+    },
+    {
+      "id": "plan_180d",
+      "name": "Gói 180 Ngày",
+      "duration_days": 180,
+      "price_vnd": 200000,
+      "badge": "CHUYÊN NGHIỆP",
+      "subtitle": "Full tính năng • 180 ngày",
+      "max_accounts": 999,
+      "max_concurrency": 30,
+      "enabled": true,
+      "sort_order": 3
+    },
+    {
+      "id": "plan_360d",
+      "name": "Gói 360 Ngày",
+      "duration_days": 360,
+      "price_vnd": 299000,
+      "badge": "VIP 1 NĂM",
+      "subtitle": "Full tính năng • 360 ngày",
+      "max_accounts": 999,
+      "max_concurrency": 30,
+      "enabled": true,
+      "sort_order": 4
+    }
+  ]
+}
